@@ -1,13 +1,162 @@
+@import url('https://api.fontshare.com/v2/css?f[]=chillax@400&f[]=satoshi@400&display=swap');
+
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
+  font-family: 'Satoshi', sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  background-color: #FFFFFF;
 }
 
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
+}
+
+.Home {
+  margin-left: 20px;
+}
+
+.Home h1 {
+  padding-left: 20px;
+  color: #3C3744;
+  text-align: center;
+}
+
+.About {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.About .AboutMe {
+  display: inline;
+  margin: 10px;
+  max-width: 60%;
+}
+
+.About img {
+  display: inline;
+  max-width: 15%;
+  border-radius: 50%;
+}
+
+.Name {
+  color: #ED2435;
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  /* max-width: 600px; */
+  margin: 0 auto;
+  border-bottom: 5px solid #1982C4;
+  z-index: 1100;
+  background-color: #FFFFFF;
+}
+
+.navbar h1 {
+  color: #3C3744;
+}
+
+.navbar .links {
+  margin-left: auto;
+  text-decoration: none;
+  color: #B4C5E4;
+}
+
+.navbar a {
+  margin-left: 16px;
+  text-decoration: none;
+  padding: 6px;
+}
+
+.Socials {
+  align-items: center;
+  justify-content: right;
+  text-align: center;
+}
+
+.social {
+  vertical-align: top;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.social img {
+  width: 3%;
+  display: inline;
+  padding-right: 10px;
+  border-radius: 0%;
+}
+
+div .Project {
+  position: relative;
+  display: inline-block;
+  margin: 40px;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.Projects {
+  align-items: top;
+  text-align: center;
+}
+
+.Project {
+  vertical-align: top;
+  text-align: center;
+  text-overflow: scroll;
+  display: flex;
+  max-width: 40%;
+  height: 200px;
+  border-color: #3C3744;
+  border-style: solid;
+  background-color: #DEDBD2;
+}
+
+.Project .summary {
+  font-size: 0.8rem;
+}
+
+
+.Project h2 {
+  color: #090C9B;
+}
+
+.Project .link {
+  text-decoration: none;
+  color: #3066BE;
+  padding: 6px;
+}
+
+.Project p {
+  max-width: 100%;
+  padding: 10px;
+  height: 50px;
+  color: #3C3744;
+  overflow-y: scroll;
+  overflow-x: hidden;
+}
+
+.Project .link:hover {
+  box-shadow: 3px 3px 1px #B4C5E4;
+  color: #090C9B;
+
+}
+
+@media (max-width: 750px) {
+  .Project {
+    display: block;
+    justify-content: center;
+    align-items: center;
+    max-width: 80%;
+  }
+
+  .Project h2 {
+    font-size: 0.8 rem;
+  }
 }
